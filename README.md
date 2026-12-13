@@ -1,4 +1,4 @@
-# ✅ Lista de Tarefas
+# Lista de Tarefas
 
 Aplicação web para organizar tarefas do dia, com prazo, status e barra de progresso. Feita com HTML, CSS e JavaScript puro, e os dados ficam salvos no navegador.
 
