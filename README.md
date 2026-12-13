@@ -60,4 +60,4 @@ lista-de-tarefas/
 ## Autor
 
 **Jorge Augusto** — Estudante de Ciência da Computação na UERN
-GitHub: [jorge20250026002-ui](https://github.com/jorge20250026002-ui) · LinkedIn: [seu-link-do-linkedin]
+GitHub: [jorge20250026002-ui](https://github.com/jorge20250026002-ui) 
